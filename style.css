@@ -1,0 +1,30 @@
+body{
+    background-color: darkorange;
+    text-align: center;
+    padding: 20px;
+    margin: 20px;
+}
+a{
+    color: white;
+    text-decoration: none;
+    font-size: 1.5rem;
+    margin: 20px;
+}
+a:hover{
+    color: rgb(0, 255, 187);  
+    text-decoration: underline;
+    background-color: red;
+    transition:0.3s;
+    border-radius: 2px;
+}
+nav{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20%;
+    padding: 5px;
+    background-color: crimson;
+    position: sticky;
+    top: 0;
+    border-radius: 10px;
+}
